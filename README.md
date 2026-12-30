@@ -1,16 +1,40 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Roan23456/Roan23456** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# `> Hola, soy Roan23456` 🟢
 
-Here are some ideas to get you started:
+### `Explorando. Aprendiendo. Construyendo.`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub followers](https://img.shields.io/github/followers/Roan23456?style=flat&logo=github&label=seguidores&color=00C853)](https://github.com/Roan23456?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=Roan23456&style=flat&color=00C853&label=visitas)](https://github.com/Roan23456)
+
+</div>
+
+```text
+┌──(roan㉿github)-[~]
+└─$ whoami
+   Una mente curiosa, con ganas de aprender y crear cosas útiles.
+
+└─$ cat /mission.txt
+   Explorar la tecnología, resolver problemas y compartir proyectos.
+
+└─$ echo $STATUS
+   [ APRENDIENDO // EXPERIMENTANDO // CONSTRUYENDO ]
+```
+
+## `> Sobre mí`
+
+- 🔍 Me interesa descubrir cómo funciona la tecnología.
+- 🧠 Siempre aprendiendo algo nuevo.
+- 🛠️ Convirtiendo ideas en proyectos, paso a paso.
+- 🤝 Abierto a colaborar y compartir conocimiento.
+
+## `> Encuéntrame`
+
+- 🐙 [GitHub](https://github.com/Roan23456)
+
+<div align="center">
+
+`01010010 01101111 01100001 01101110`  
+**Acceso concedido. Sigue explorando.**
+
+</div>
